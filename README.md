@@ -52,7 +52,3 @@ The goal of this project is to:
 - **Data source**: Maven Analytics : Financial Consumer Complaints excel
 - **Techniques**: Key Influencer analysis, anomaly detection, segmentation.
 
-
-
-## 📧 Contact
-For questions or collaboration opportunities, reach out via GitHub Issues or email.
